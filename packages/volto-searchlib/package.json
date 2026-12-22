@@ -88,7 +88,7 @@
     "lint-staged": "^14.0.1",
     "md5": "^2.3.0",
     "pofile": "1.0.10",
-    "vite": "6.4.3",
+    "vite": "6.4.6",
     "vitest": "3.2.7",
     "@plone/registry": "workspace:*",
     "@plone/types": "workspace:*",
